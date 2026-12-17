@@ -1,1 +1,1 @@
---platform=linux/amd64 ghcr.io/ggml-org/llama.cpp:server-cuda13
+ghcr.io/ggml-org/llama.cpp:server-cuda13
