@@ -1,2 +1,1 @@
-ghcr.io/snowdreamtech/frps:nightly-alpine3.20
-phpdockerio/php:7.4-fpm
+ghcr.io/ggml-org/llama.cpp:server-cuda13
